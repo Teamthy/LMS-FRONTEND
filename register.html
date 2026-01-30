@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create your Learning Management System account">
+  <meta name="theme-color" content="#E6FF2B">
+  <title>Register - LMS</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="auth-layout">
+    <div class="auth-card">
+      <h1>Create Account</h1>
+      <p class="auth-card-subtitle">Join our learning community</p>
+
+      <div id="alert-container" aria-live="polite" aria-atomic="true"></div>
+
+      <form id="register-form" novalidate>
+        <div class="form-group">
+          <label for="name">Full Name</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Team Thy"
+            required
+            autocomplete="name"
+          />
+          <span class="form-error" id="name-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="you@example.com"
+            required
+            autocomplete="email"
+          />
+          <span class="form-error" id="email-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="••••••••"
+            required
+            autocomplete="new-password"
+            minlength="8"
+          />
+          <span class="form-error" id="password-error"></span>
+          <small class="text-tertiary" style="display: block; margin-top: var(--space-xs);">
+            At least 8 characters
+          </small>
+        </div>
+
+        <div class="form-group">
+          <label for="password-confirm">Confirm Password</label>
+          <input
+            type="password"
+            id="password-confirm"
+            name="password-confirm"
+            placeholder="••••••••"
+            required
+            autocomplete="new-password"
+          />
+          <span class="form-error" id="password-confirm-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="role">User Type</label>
+          <select id="role" name="role" required>
+            <option value="">Select your role</option>
+            <option value="student">Student</option>
+            <option value="instructor">Instructor</option>
+            <option value="admin">Administrator</option>
+          </select>
+          <span class="form-error" id="role-error"></span>
+        </div>
+
+        <div class="form-group">
+          <label for="terms" style="display: flex; align-items: center; gap: var(--space-sm); margin-bottom: 0;">
+            <input
+              type="checkbox"
+              id="terms"
+              name="terms"
+              required
+              style="width: auto; margin: 0;"
+            />
+            <span>
+              I agree to the
+              <a href="#terms" target="_blank">Terms of Service</a>
+            </span>
+          </label>
+          <span class="form-error" id="terms-error"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block btn-lg">
+          Create Account
+        </button>
+      </form>
+
+      <div class="auth-card-footer">
+        Already have an account?
+        <a href="index.html">Sign in</a>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="js/auth.js"></script>
+</body>
+</html>
